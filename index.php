@@ -4,11 +4,10 @@
     <title>Challenge Backend PHP</title>
 </head>
 <body>
-    <h2>👇Form Pendaftaran👇</h2>
+    <h2>👇Form Pendaftaran👇🤗</h2>
     <form action="submit.php" method="POST">
         <label>Nama:</label><br>
         <input type="text" name="nama"><br><br>
-
         <label>Tanggal Lahir:</label><br>
         <input type="date" name="tanggal_lahir"><br><br>
 
